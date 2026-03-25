@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from 'react'
 import './style.css'
-import Trash from '../../assets/Trash1.svg'
+import Trash from '../../assets/trash1.svg'
 import api from '../../services/api'
 
 function Home() {
@@ -63,7 +63,7 @@ function Home() {
             <p>Email: <span>{user.email}</span></p>
           </div>
           <button onClick={() => deleteUsers(user.id)}>
-            <img src={Trash} />
+            <img src={trash} />
           </button>
         </div>
 
