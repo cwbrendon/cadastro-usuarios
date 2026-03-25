@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from 'react'
 import './style.css'
-import Trash from '../../assets/trash1.svg'
+import Trash from '../../../public/trash1.svg'
 import api from '../../services/api'
 
 function Home() {
