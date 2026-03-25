@@ -63,7 +63,7 @@ function Home() {
             <p>Email: <span>{user.email}</span></p>
           </div>
           <button onClick={() => deleteUsers(user.id)}>
-            <img src={trash} />
+            <img src={Trash} />
           </button>
         </div>
 
